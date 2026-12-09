@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=38&duration=3000&color=58A6FF&center=true&vCenter=true&width=600&lines=Gowtham+Chinnan" alt="Gowtham Chinnan" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=38&duration=3000&color=58A6FF&center=true&vCenter=true&width=600&lines=Gowtham" alt="Gowtham Chinnan" />
 </h1>
 
 <p align="center">
@@ -112,7 +112,7 @@ const gowtham = {
 
 ## 🚀 Featured Projects
 
-### 💰 Thavanai (Siva Thul Finance) — Microfinance & Chit System (FLAGSHIP 🚀)
+### 💰 GS Finance SaaS Login — Microfinance & Chit System (FLAGSHIP 🚀)
 
 🔗 [github.com/Gowthamchinnan/Thavanai](https://github.com/Gowthamchinnan/Thavanai)
 
@@ -131,15 +131,6 @@ const gowtham = {
 💡 Digital ledger for wedding & function cash/gift contributions
 🛍️ Instant receipt generation, donor search & village grouping
 ⚡ Automated total reconciliation & report export
-
----
-
-### 📊 Sales & Business KPI Analytics — Power BI Dashboard
-
-🔗 [github.com/Gowthamchinnan](https://github.com/Gowthamchinnan)
-
-💡 End-to-end business performance & revenue analytics
-📚 Interactive drill-downs, DAX measures & trend forecasting
 
 ---
 
